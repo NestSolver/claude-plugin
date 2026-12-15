@@ -9,8 +9,10 @@ Claude to NestSolver, a planner for shops, and teaches Claude how to use it:
   each bar or sheet, the cut order, the offcuts worth keeping and the waste.
 - **True-shape nesting** (`nest-parts`): parts from DXF, DWG or SVG
   drawings, shared in the chat or saved before, plus rectangles and
-  circles, nested on sheets with spacing, rotation and common-line cutting,
-  with links to the plan's cutter files.
+  circles, nested on sheets with spacing and rotation, with a link that
+  opens the plan in NestSolver, where its drawings download. Common-line
+  cutting and cutter files for LightBurn, SheetCam or CypCut need the Bench
+  plan or higher.
 - **Load planning** (`plan-load`): cartons on pallets and pallets in trucks
   and containers, with stacking rules, the centre of gravity, loading steps,
   and a semi-trailer's axle loads checked against US Interstate or EU road

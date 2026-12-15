@@ -30,12 +30,14 @@ Ask only for what is missing, in one short message:
 
 ## 3. Solve, then read the plan back
 
-Call the `solve_*` tool once. Answer with what a shop works from:
+Call the `solve_*` tool once. It answers in summary: bars or sheets cut alike come as one entry with their `count`, and each part is counted by label rather than placed. Answer with what a shop works from:
 
-- How many bars or sheets are used, and which parts come from each.
-- The cut order for each bar or sheet (for a panel saw, by stage).
+- How many bars or sheets are used, and which parts come from each: "4 × 6000 mm bar: 3 × Rail 1250, 2 × Stile 840".
+- For a panel saw, the fence settings, stage by stage.
 - The offcuts worth keeping (drops or reusable leftovers), and the yield or waste.
 - Anything left out, and why.
+
+Only when the person asks where each cut or part sits, call the same tool again with the same list and `detail: "full"`. It is another search, the same plan, and a long answer.
 
 Lead with a two-line summary, then a short list or table for each bar or sheet.
 

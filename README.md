@@ -9,8 +9,10 @@ to use NestSolver's tools well:
   or a CNC router: which parts come from each bar or sheet, the cut order,
   the offcuts worth keeping and the waste.
 - **nest-parts**: true-shape nesting of parts from DXF, DWG or SVG
-  drawings, shared in the chat or saved before, with spacing, rotation and
-  common-line cutting, and links to the plan's cutter files.
+  drawings, shared in the chat or saved before, with spacing and rotation,
+  and a link that opens the plan in NestSolver, where its drawings
+  download. Common-line cutting and cutter files for LightBurn, SheetCam or
+  CypCut need the Bench plan or higher.
 - **plan-load**: cartons on pallets and pallets in trucks and containers,
   with stacking rules, the centre of gravity, loading steps, and axle loads
   checked against US Interstate or EU road rules.
