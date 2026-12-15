@@ -32,7 +32,7 @@ Answer with:
 - Anything left out, and why.
 - The report's `portal_url`, which opens the plan in NestSolver, where its packet and labels print.
 
-When the person wants the load as a spreadsheet, call `get_plan_export` with the plan id and `format` `excel` (an `.xlsx` workbook) or `csv`, and save the file by downloading its `download_url` under its `filename`, with `curl -fsSL -o "<filename>" "<download_url>"` where you can run commands; the link needs no key and works for an hour. If you can't save files, give the person the link to open in a browser.
+When the person wants the load as a spreadsheet, call `get_plan_export` with the plan id and `format` `excel` (an `.xlsx` workbook) or `csv`, and save the file by downloading its `download_url` under its `filename` where you can save files; the link needs no key and works for an hour. If you can't save files, give the person the link to open in a browser.
 
 Report the plan as NestSolver gives it. Don't rearrange the load yourself; if a figure looks wrong, say so and offer to plan again with corrected input.
 
