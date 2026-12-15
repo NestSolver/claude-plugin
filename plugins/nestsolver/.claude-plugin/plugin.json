@@ -10,7 +10,7 @@
   },
   "homepage": "https://nestsolver.com/mcp",
   "repository": "https://github.com/NestSolver/claude-plugin",
-  "icon": "./icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://docs.nestsolver.com/mcp",
   "supportUrl": "https://nestsolver.com/faq",
   "privacyPolicyUrl": "https://nestsolver.com/privacy",
