@@ -26,7 +26,8 @@ Ask only for what is missing, in one short message:
 - Every length is a **decimal string** in the request's unit, like `"1250"` or `"23.625"`. Convert fractions first: 23 5/8 in is `"23.625"`, and a 1/8 in kerf is `"0.125"`.
 - **Linear** (`solve_linear`): `unit`, `kerf`, `target` (`"bars"` for the fewest bars, `"waste"` for the least waste, `"drop"` to keep the longest drop), `strict: false`, `stocks: [{"length", "qty", "minimum_drop", "zones": []}]` (`qty` `""` for as many as needed, `minimum_drop` `""` for none) and `parts: [{"length", "quantity", "label"}]`.
 - **Sheet** (`solve_sheet`): `unit`, `kerf`, `mode` (`"guillotine"` for a panel saw, `"free"` for a CNC router), `sheets: [{"width", "height", "qty"}]` and `parts: [{"width", "height", "quantity", "label"}]`. Optional: `minimum_leftover`, `target` (`"sheets"`, `"waste"`, `"leftover"` or `"fence"` for the fewest fence settings on a panel saw), a sheet's `grain` (`"width"` or `"height"`) and a part's `grain_along`.
-- For a long list, dozens of rows, call the `validate_*` tool first. It is free, and it names each problem at its field. Fix those, then solve.
+- Leave out `material_key` unless the person names more than one material or asks to keep materials apart. A single material needs no key.
+- For a long list, dozens of rows, call the `validate_*` tool first. It is free, and it names each problem at its field. Fix those, then solve. A check only checks the list: once it passes, call the matching `solve_*` tool in the same turn, without stopping to ask.
 
 ## 3. Solve, then read the plan back
 
